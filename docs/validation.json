@@ -1,0 +1,15 @@
+{
+  "review_date": "2026-11-27",
+  "scope": "default branch files and imported notebook snapshots",
+  "method": "JSON format and Python AST parsing; standard one-line notebook magics excluded from AST",
+  "full_dataset_execution": false,
+  "files": [
+    {
+      "repo": "NPP_Cripto_D-W",
+      "path": "notebooks/ID_(Ingenieria_de_Datos)07_2023_07_2026.ipynb",
+      "checked": 41,
+      "skipped": [],
+      "errors": []
+    }
+  ]
+}

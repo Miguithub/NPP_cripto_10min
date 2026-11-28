@@ -1,0 +1,9 @@
+# Dependency inventory; use the selected notebook setup cell for its exact environment.
+# Optional model families may require only a subset. No single environment lock is claimed.
+lightgbm
+numpy
+pandas
+scikit-learn
+scipy
+statsmodels
+xgboost
