@@ -1,0 +1,29 @@
+{
+  "review_date": "2026-11-27",
+  "scope": "default branch files and imported notebook snapshots",
+  "method": "JSON format and Python AST parsing; standard one-line notebook magics excluded from AST",
+  "full_dataset_execution": false,
+  "files": [
+    {
+      "repo": "NPP_Cripto_5min",
+      "path": "merge_y_limpieza_11_2024_12_2025.ipynb",
+      "checked": 124,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "NPP_Cripto_5min",
+      "path": "notebooks/Analisis_Variables_BTC.ipynb",
+      "checked": 38,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "NPP_Cripto_5min",
+      "path": "ID(Ingenieria de Datos)11/2024-01/2026.ipynb",
+      "checked": 146,
+      "skipped": [],
+      "errors": []
+    }
+  ]
+}
