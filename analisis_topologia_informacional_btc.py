@@ -72,7 +72,7 @@ from sklearn.model_selection import TimeSeriesSplit
 from sklearn.tree import DecisionTreeClassifier
 
 
-SOURCE_CHAT = "https://chatgpt.com/share/6a9da6eb-5c68-83e9-8b4d-c3c4109c5ff1"
+SOURCE_CHAT = "exploracion_previa"
 CLASS_NAMES = {
     "3_regimes": ("LOW", "MID", "HIGH"),
     "5_extreme_4_5": ("EXTREME_LOW", "LOW", "MID", "HIGH", "EXTREME_HIGH"),
