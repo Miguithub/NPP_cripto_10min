@@ -2,7 +2,7 @@
 
 ## 1. Alcance
 
-Este experimento traduce a un pipeline reproducible el recorrido documentado en el chat compartido [«Acceso a Drive»](https://chatgpt.com/share/6a9da6eb-5c68-83e9-8b4d-c3c4109c5ff1). Su pregunta no es si `BTC_y` predice mecánicamente el precio de Bitcoin, sino **qué tipo de información económica contiene la posición relativa de BTC dentro del simplex transaccional**.
+Este experimento traduce a un pipeline reproducible el recorrido exploratorio previo. Su pregunta no es si `BTC_y` predice mecánicamente el precio de Bitcoin, sino **qué tipo de información económica contiene la posición relativa de BTC dentro del simplex transaccional**.
 
 `BTC_y` es una coordenada composicional: representa participación o probabilidad relativa y sólo adquiere significado respecto de la masa total del sistema. En este sentido operativo se la denomina *topología informacional*. El término no implica que este script pruebe por sí solo una topología matemática completa ni el NPP causal: estudia una coordenada del estado sistémico y su utilidad predictiva incremental.
 

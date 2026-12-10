@@ -1,5 +1,5 @@
 {
-  "source_chat": "https://chatgpt.com/share/6a9da6eb-5c68-83e9-8b4d-c3c4109c5ff1",
+  "source_chat": "exploracion_previa",
   "scientific_scope": "Utilidad incremental de la coordenada BTC_y del simplex como descriptor de regímenes futuros de volatilidad; no es una prueba causal del NPP completo.",
   "config": {
     "price_path": "/content/drive/MyDrive/0626p.parquet",
