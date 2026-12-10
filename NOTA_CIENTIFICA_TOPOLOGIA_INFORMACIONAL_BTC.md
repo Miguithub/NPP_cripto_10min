@@ -2,7 +2,7 @@
 
 ## 1. Alcance
 
-Este experimento traduce a un pipeline reproducible el recorrido documentado en el chat compartido [«Acceso a Drive»](https://chatgpt.com/share/6a9da6eb-5c68-83e9-8b4d-c3c4109c5ff1). Su pregunta no es si `BTC_y` predice mecánicamente el precio de Bitcoin, sino **qué tipo de información económica contiene la posición relativa de BTC dentro del simplex transaccional**.
+Este experimento traduce a un pipeline reproducible el recorrido exploratorio previo. Su pregunta no es si `BTC_y` predice mecánicamente el precio de Bitcoin, sino **qué tipo de información económica contiene la posición relativa de BTC dentro del simplex transaccional**.
 
 `BTC_y` es una coordenada composicional: representa participación o probabilidad relativa y sólo adquiere significado respecto de la masa total del sistema. En este sentido operativo se la denomina *topología informacional*. El término no implica que este script pruebe por sí solo una topología matemática completa ni el NPP causal: estudia una coordenada del estado sistémico y su utilidad predictiva incremental.
 
@@ -37,7 +37,7 @@ El análisis previo encontró:
 - la ingeniería multiescala de `BTC_y` aportó poco en tres regímenes, pero fue material al separar extremos: con cinco regímenes y colas del `4.5%`, Macro-F1 holdout pasó de `0.2588` a `0.2895` (`+11.9%` relativo), y walk-forward de `0.2304` a `0.2562` (`+11.2%`), ganando en cinco de cinco folds;
 - en cinco quintiles libres la mejora fue intermedia: `+7.4%` relativo en holdout y `+4.8%` en walk-forward.
 
-Estos valores son antecedentes del chat, no resultados precargados por el nuevo script. El pipeline vuelve a estimarlos sobre los archivos proporcionados y exporta todas las métricas con su modelo y split explícitos.
+Estos valores son antecedentes de la exploración previa, no resultados precargados por el nuevo script. El pipeline vuelve a estimarlos sobre los archivos proporcionados y exporta todas las métricas con su modelo y split explícitos.
 
 ## 4. Traducción experimental A–K
 
@@ -89,7 +89,7 @@ En ambos casos un valor positivo favorece la incorporación de la topología. El
 - Las colas y grupos empleados en pruebas predictivas se definen sobre train.
 - La exploración de lags se restringe al bloque de desarrollo; el holdout no se usa para elegir hipótesis.
 
-Este último punto hace al pipeline más conservador que la exploración inicial del chat y puede producir pequeñas diferencias numéricas.
+Este último punto hace al pipeline más conservador que la exploración inicial y puede producir pequeñas diferencias numéricas.
 
 ## 7. Familias de variables
 
